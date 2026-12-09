@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itacate Veloz</title>
+    <style>
+        /* Estilos CSS */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        header, nav, section, footer {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #cccccc;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 15px;
+        }
+        /* Hace que la imagen se adapte a pantallas pequeñas */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        /* Estilos para la tabla */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #999999;
+            padding: 8px;
+            text-align: left;
+        }
+        /* Estilos para el formulario */
+        form div {
+            margin-bottom: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        /* video de YouTube */
+        .video-contenedor {
+            position: relative;
+            padding-bottom: 56.25%; /* Proporción 16:9 */
+            height: 0;
+        }
+        .video-contenedor iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header y menú de navegación -->
+    <header>
+        <h1>Itacate Veloz</h1>
+        <nav aria-label="Menú principal">
+            <ul>
+                <li><a href="#presentacion">Inicio</a></li>
+                <li><a href="#receta">Receta Rápida</a></li>
+                <li><a href="#multimedia">Video</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección de presentación -->
+        <section id="presentacion">
+            <h2>Comida casera en minutos</h2>
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600" alt="Plato con ensalada fresca de vegetales variados">
+            <p>
+                Bienvenido a Itacate Veloz. Aquí encontrarás ideas prácticas y saludables para preparar tus comidas diarias sin complicaciones, ahorrando tiempo en la cocina y disfrutando del mejor sabor casero.
+            </p>
+        </section>
+
+        <!-- Tabla de información -->
+        <section id="receta">
+            <h2>Receta Rápida: Ensalada Fresca</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingrediente</th>
+                        <th>Cantidad</th>
+                        <th>Preparación</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lechuga romana</td>
+                        <td>2 tazas</td>
+                        <td>Lavar, desinfectar y trocear con las manos.</td>
+                    </tr>
+                    <tr>
+                        <td>Tomate cherry</td>
+                        <td>10 piezas</td>
+                        <td>Cortar por la mitad.</td>
+                    </tr>
+                    <tr>
+                        <td>Pechuga de pollo asada</td>
+                        <td>150 gramos</td>
+                        <td>Cortar en tiras delgadas.</td>
+                    </tr>
+                    <tr>
+                        <td>Aceite de oliva y limón</td>
+                        <td>1 cucharada</td>
+                        <td>Mezclar todo en un tazón y servir al momento.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Sección multimedia -->
+        <section id="multimedia">
+            <h2>Aprende con nosotros</h2>
+            <div class="video-contenedor">
+                <iframe 
+                    src="https://www.youtube.com/embed/bjJxAQ4snKo" 
+                    title="Plato del bien comer" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Escribe tu nombre">
+                </div>
+                <div>
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+                </div>
+                <div>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required minlength="10" placeholder="Escribe tu duda o comentario"></textarea>
+                </div>
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Itacate Veloz. Todos los derechos reservados.</p>
+        <p>
+            Síguenos en: 
+            <a href="https://www.instagram.com/p/DgIZzO5ESyt/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </p>
+    </footer>
+
+</body>
+</html>
